@@ -20,7 +20,7 @@ Welcome to the VirusTotalSDK wiki!
 Dim tkn = Await VirusTotalSDK.GetToken.GetToken("user", "pass")
 ```
 
-**set client **
+**set client**
 ```vb
 Dim cLENT As VirusTotalSDK.IClient = New VirusTotalSDK.VClient("token", Nothing, Nothing)
 ```
