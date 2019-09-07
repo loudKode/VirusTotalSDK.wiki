@@ -17,12 +17,14 @@ Welcome to the VirusTotalSDK wiki!
 # Example:
 **get token**
 ```vb
-Dim tkn= Await VirusTotalSDK.GetToken.GetToken("user", "pass")
+Dim tkn = Await VirusTotalSDK.GetToken.GetToken("user", "pass")
 ```
+
 **set client **
 ```vb
 Dim cLENT As VirusTotalSDK.IClient = New VirusTotalSDK.VClient("token", Nothing, Nothing)
 ```
+
 **upload small or large file(> 32 mb)**
 ```vb
 Dim RSLT = Await cLENT.Upload("C:\VB.exe", VirusTotalSDK.VClient.SentType.file, "VB.exe", nothing, nothing)
