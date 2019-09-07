@@ -5,14 +5,14 @@ Welcome to the VirusTotalSDK wiki!
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.VirusTotalSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.VirusTotalSDK)<br>
 
 # Functions:
-UserInfo
-Report
-ReScan
-Download
-Upload
-UploadCompressed
-UploadCompressedDirectory
-ScanUrl
+* UserInfo
+* Report
+* ReScan
+* Download
+* Upload
+* UploadCompressed
+* UploadCompressedDirectory
+* ScanUrl
 
 # Example:
 **get token**
